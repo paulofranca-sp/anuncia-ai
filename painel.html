@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Anuncia aí — Painel de cadastros | Paulo França Imóveis</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23E8590C'/><path d='M50 22 20 47v31h22V60h16v18h22V47z' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="painel.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-inner">
+    <a class="marca" href="./">
+      <span class="marca-icone" aria-hidden="true">
+        <svg viewBox="0 0 100 100" width="34" height="34"><rect width="100" height="100" rx="20" fill="#E8590C"/><path d="M50 22 20 47v31h22V60h16v18h22V47z" fill="#fff"/></svg>
+      </span>
+      <span class="marca-texto">
+        <strong>Anuncia aí</strong>
+        <small>Paulo França Imóveis</small>
+      </span>
+    </a>
+    <span class="topo-tag">Painel</span>
+  </div>
+</header>
+
+<main class="envolve">
+
+  <!-- ===================== TELA 1 — SENHA ===================== -->
+  <section class="painel-tela" id="tela-login">
+    <div class="painel-intro">
+      <h1>Painel de cadastros</h1>
+      <p>Os imóveis cadastrados pelo formulário aparecem aqui, com resumo no formato da Pilar e o botão para subir em 1 clique.</p>
+    </div>
+
+    <div class="cartao">
+      <div class="campo">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" autocomplete="current-password" placeholder="••••••••">
+        <span class="erro" id="erro-login"></span>
+      </div>
+      <button class="btn-primario" id="btnEntrar" type="button">Entrar →</button>
+    </div>
+
+    <p class="nota lgpd">Este painel é interno. Os dados mostrados aqui são apenas características do imóvel e o nome do proprietário — nada de CPF, documento ou dado bancário.</p>
+  </section>
+
+  <!-- ===================== TELA 2 — LISTA ===================== -->
+  <section class="painel-tela" id="tela-lista" hidden>
+    <div class="painel-topo">
+      <div>
+        <h1>Cadastros recebidos</h1>
+        <span class="contagem" id="contagem">carregando…</span>
+      </div>
+      <div class="acoes">
+        <button class="btn-secundario" id="btnAtualizar" type="button">↻ Atualizar</button>
+        <button class="btn-secundario" id="btnSair" type="button">Sair</button>
+      </div>
+    </div>
+
+    <div id="aviso" class="nota" hidden></div>
+    <div id="lista"></div>
+
+    <div class="cartao vazio" id="vazio" hidden>
+      <strong>Nenhum cadastro por enquanto.</strong>
+      <p>Quando alguém preencher o formulário, o imóvel aparece aqui — e você recebe o aviso por e-mail.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== MODAL DE CONFIRMAÇÃO ===================== -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-caixa">
+    <h2 id="modal-titulo">Subir pra Pilar?</h2>
+    <div id="modal-texto"></div>
+    <div class="modal-acoes">
+      <button class="btn-secundario" id="modal-nao" type="button">Cancelar</button>
+      <button class="btn-primario" id="modal-sim" type="button">Sim, subir</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== RESULTADO ===================== -->
+<div class="modal" id="resultado" hidden>
+  <div class="modal-caixa">
+    <div id="resultado-corpo"></div>
+    <div class="modal-acoes">
+      <button class="btn-primario" id="resultado-fechar" type="button">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<script src="dados.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>

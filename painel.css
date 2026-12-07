@@ -1,0 +1,141 @@
+/* Anuncia aí — painel interno (reutiliza as variáveis do styles.css) */
+
+.painel-tela { padding: 30px 0 60px; }
+
+.painel-intro h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.02em; }
+.painel-intro p { color: var(--tinta-suave); margin: 0 0 22px; max-width: 56ch; }
+
+.cartao {
+  background: #fff;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 20px;
+}
+
+.cartao.vazio { text-align: center; color: var(--tinta-suave); }
+.cartao.vazio strong { color: var(--tinta); display: block; font-size: 17px; margin-bottom: 6px; }
+.cartao.vazio p { margin: 0; }
+
+/* topo da lista */
+.painel-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.painel-topo h1 { font-size: 26px; margin: 0 0 2px; letter-spacing: -.02em; }
+.contagem { color: var(--tinta-suave); font-size: 14px; }
+.acoes { display: flex; gap: 8px; }
+
+#aviso { margin-bottom: 16px; }
+
+/* cartões de submissão */
+.item {
+  background: #fff;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.item.aberto { border-color: var(--marca); box-shadow: 0 2px 10px rgba(232, 89, 12, .10); }
+
+.item-cab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 16px;
+  cursor: pointer;
+  user-select: none;
+}
+.item-cab:hover { background: #FFFBEB; }
+
+.item-info { flex: 1; min-width: 0; }
+.item-nome { font-weight: 700; font-size: 16.5px; }
+.item-sub { color: var(--tinta-suave); font-size: 13.5px; margin-top: 2px; }
+
+.badge {
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  color: var(--marca-escura);
+  border-radius: 999px;
+  padding: 3px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge.cinza { background: #F5F5F4; border-color: var(--linha); color: var(--tinta-suave); }
+
+.item-corpo { padding: 0 16px 16px; border-top: 1px solid var(--linha); }
+
+/* resumo no formato da Pilar */
+.grupo-resumo { margin-top: 16px; }
+.grupo-resumo h4 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--marca-escura);
+  margin: 0 0 4px;
+}
+.grupo-resumo table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.grupo-resumo th, .grupo-resumo td { text-align: left; padding: 9px 4px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.grupo-resumo th { width: 42%; font-weight: 600; color: var(--tinta-suave); font-size: 13px; }
+.grupo-resumo tr:last-child th, .grupo-resumo tr:last-child td { border-bottom: 0; }
+
+.sinal { font-weight: 700; }
+.sinal.sim { color: var(--ok); }
+.sinal.nao { color: var(--erro); }
+.valor-vazio { color: #A8A29E; }
+
+.resumo-features { color: var(--tinta-suave); font-size: 13.5px; margin-top: 4px; }
+
+.acao-item { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.acao-item .btn-primario { flex: 1; min-width: 200px; }
+
+/* resultado do envio */
+.resultado-titulo { font-size: 20px; margin: 0 0 8px; }
+.resultado-titulo.ok { color: var(--ok); }
+.resultado-titulo.erro { color: var(--erro); }
+.resultado-dados { background: #F5F5F4; border-radius: 8px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+.resultado-dados strong { font-family: ui-monospace, monospace; }
+.resultado-p { color: var(--tinta-suave); font-size: 14.5px; margin: 0; }
+
+/* modais */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(27, 25, 23, .55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 60;
+}
+.modal[hidden] { display: none; }
+
+.modal-caixa {
+  background: #fff;
+  border-radius: var(--raio);
+  max-width: 500px;
+  width: 100%;
+  padding: 22px;
+  max-height: 88vh;
+  overflow: auto;
+}
+.modal-caixa h2 { margin: 0 0 8px; font-size: 20px; }
+.modal-acoes { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+
+.lista-confirmacao { margin: 10px 0 0; padding-left: 18px; font-size: 14.5px; color: var(--tinta-suave); }
+.lista-confirmacao li { margin-bottom: 4px; }
+.lista-confirmacao b { color: var(--tinta); }
+
+@media (max-width: 640px) {
+  .painel-topo h1 { font-size: 23px; }
+  .acoes { width: 100%; }
+  .acoes .btn-secundario { flex: 1; }
+  .item-cab { align-items: flex-start; }
+  .grupo-resumo th { width: 48%; }
+  .modal-acoes { flex-direction: column-reverse; }
+  .modal-acoes .btn-primario, .modal-acoes .btn-secundario { width: 100%; }
+}
