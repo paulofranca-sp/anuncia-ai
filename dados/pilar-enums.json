@@ -1,0 +1,404 @@
+{
+  "_fonte": "GET https://api.soupilar.com.br/enums (Bearer token)",
+  "_extraido_em": "2026-12-07",
+  "_uso": "Dados oficiais da Pilar para o app Anuncia aí. Não editar à mão — refazer o GET quando a API mudar.",
+  "ad_types": {
+    "Destinations": {
+      "chavesnamao": "chavesnamao",
+      "grupozap": "grupozap",
+      "imovelweb": "imovelweb",
+      "network": "network",
+      "pilar": "pilar"
+    },
+    "Names": {
+      "chavesnamao": {
+        "highlight": "Destaque",
+        "name": "Chaves na Mão",
+        "premium_highlight": "Super destaque",
+        "standard": "Comum"
+      },
+      "grupozap": {
+        "highlight": "Destaque",
+        "name": "Canal Pro",
+        "premiere_highlight": "Destaque Premium",
+        "premiere_special": "Destaque Especial",
+        "premium_highlight": "Super destaque",
+        "standard": "Comum",
+        "triple": "Destaque Triplo"
+      },
+      "imovelweb": {
+        "highlight": "Destaque",
+        "name": "Imóvel Web",
+        "premium_highlight": "Super destaque",
+        "standard": "Comum"
+      },
+      "pilar": {
+        "highlight": "Destaque",
+        "name": "PilarHomes",
+        "premium_highlight": "Super destaque",
+        "standard": "Comum"
+      }
+    },
+    "Types": {
+      "highlight": "highlight",
+      "premiere_highlight": "premiere_highlight",
+      "premiere_special": "premiere_special",
+      "premium_highlight": "premium_highlight",
+      "standard": "standard",
+      "triple": "triple"
+    }
+  },
+  "categories": {
+    "differentials": "Diferenciais",
+    "external_area": "Área externa",
+    "facilities": "Facilidades",
+    "property_type": "Tipo de propriedade",
+    "rooms": "Cômodos"
+  },
+  "deal_assignment_strategy": {
+    "custom_rules": "Regras personalizadas",
+    "indicador": "Responsável pelo imóvel",
+    "roundrobin": "Roleta",
+    "single_assignment": "Atribuição única"
+  },
+  "deal_channels": {
+    "carteira": "Carteira",
+    "facebook_ads": "Facebook Ads",
+    "google": "Google",
+    "instagram_ads": "Instagram Ads",
+    "instagram_organic": "Instagram Orgânico",
+    "outro": "Outro",
+    "pilar_homes": "Pilar Homes",
+    "portais": "Portais",
+    "site": "Site"
+  },
+  "developmentStage": {
+    "new_development": "Lançamento"
+  },
+  "displayAddress": {
+    "full": "full",
+    "region": "region",
+    "street": "street"
+  },
+  "features": {
+    "accessibility": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "facilities",
+      "name": "Acessibilidade"
+    },
+    "air_conditioning": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "differentials",
+      "name": "Ar-condicionado"
+    },
+    "all_time_frontdesk": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Portaria 24hrs"
+    },
+    "author_architecture": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "differentials",
+      "name": "Arquitetura de autor"
+    },
+    "banquet_hall": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Salão de festas"
+    },
+    "barbecue_grill": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Churrasqueira"
+    },
+    "bathtub": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Banheira"
+    },
+    "bike_parking": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "external_area",
+      "name": "Bicicletário"
+    },
+    "closet": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Closet"
+    },
+    "coworking": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "external_area",
+      "name": "Coworking"
+    },
+    "daytime_frontdesk": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Portaria diurna"
+    },
+    "deed_parking_spot": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Vaga escriturada"
+    },
+    "delivery_elevator": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "facilities",
+      "name": "Elevador de delivery"
+    },
+    "electric_car_parking_spot": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Vaga carro elétrico"
+    },
+    "electric_heating": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Aquecimento elétrico"
+    },
+    "electronic_frontdesk": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Portaria eletrônica"
+    },
+    "fireplace": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Lareira"
+    },
+    "fixed_parking_spot": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Vaga demarcada"
+    },
+    "for_renovation": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Para reformar"
+    },
+    "free_parking_spot": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Vaga livre"
+    },
+    "furnished": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "differentials",
+      "name": "Mobiliado"
+    },
+    "game_room": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Salão de jogos"
+    },
+    "gas_heating": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "differentials",
+      "name": "Aquecimento à gás"
+    },
+    "generator": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "facilities",
+      "name": "Gerador"
+    },
+    "gourmet_area": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Espaço gourmet"
+    },
+    "gourmet_terrace": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "rooms",
+      "name": "Varanda gourmet"
+    },
+    "green_space": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "external_area",
+      "name": "Área verde"
+    },
+    "gym": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "external_area",
+      "name": "Academia"
+    },
+    "has_lavabo": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Lavabo"
+    },
+    "heated_pool": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Piscina aquecida"
+    },
+    "home_office": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Home office"
+    },
+    "kids_space": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Brinquedoteca"
+    },
+    "laundry": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Lavanderia"
+    },
+    "media_room": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Cinema"
+    },
+    "near_metro": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "facilities",
+      "name": "Próximo ao metrô"
+    },
+    "nighttime_frontdesk": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Portaria noturna"
+    },
+    "one_per_floor": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial"],
+      "category": "differentials",
+      "name": "Um por andar"
+    },
+    "pantry": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Despensa"
+    },
+    "parking_lot": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "external_area",
+      "name": "Estacionamento"
+    },
+    "pets": {
+      "canBeFoundOn": ["small_farm", "duplex", "apartment", "village_house", "farm", "garden", "loft", "studio", "triplex", "flat", "penthouse"],
+      "category": "differentials",
+      "name": "Pet place"
+    },
+    "pets_allowed": {
+      "canBeFoundOn": ["small_farm", "duplex", "house", "apartment", "village_house", "farm", "garden", "loft", "studio", "triplex", "condo_house", "flat", "penthouse"],
+      "category": "differentials",
+      "name": "Permite animais"
+    },
+    "playground": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Playground"
+    },
+    "pool": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Piscina"
+    },
+    "private_hall": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "differentials",
+      "name": "Hall privativo"
+    },
+    "private_pool": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Piscina privativa"
+    },
+    "renovated": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "differentials",
+      "name": "Reformado"
+    },
+    "sauna": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Sauna"
+    },
+    "service_area": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "rooms",
+      "name": "Área de serviço"
+    },
+    "spa": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "studio", "flat"],
+      "category": "external_area",
+      "name": "Spa"
+    },
+    "sports_court": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Quadra esportiva"
+    },
+    "tennis_court": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Quadra de tênis"
+    },
+    "terrace": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm", "commercial", "commercial_set", "industrial_warehouse", "commercial_point", "commercial_building"],
+      "category": "rooms",
+      "name": "Varanda"
+    },
+    "valet_parking": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Manobrista"
+    },
+    "warehouse": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "differentials",
+      "name": "Depósito privativo"
+    },
+    "without_frontdesk": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "commercial", "condo_house", "condo_land"],
+      "category": "facilities",
+      "name": "Sem portaria"
+    },
+    "yard": {
+      "canBeFoundOn": ["apartment", "penthouse", "house", "duplex", "triplex", "garden", "loft", "flat", "studio", "village_house", "condo_house", "small_farm", "farm"],
+      "category": "external_area",
+      "name": "Quintal"
+    }
+  },
+  "frontDeskHours": {
+    "all_day": "24h",
+    "daytime": "Diurna",
+    "nighttime": "Noturna",
+    "none": "Não tem"
+  },
+  "propertyTypes": {
+    "apartment": "Apartamento",
+    "commercial": "Comercial",
+    "commercial_building": "Prédio",
+    "commercial_point": "Ponto Comercial",
+    "commercial_set": "Conjunto Comercial",
+    "condo_house": "Casa de condomínio",
+    "condo_land": "Terreno em condomínio",
+    "duplex": "Duplex",
+    "farm": "Fazenda",
+    "flat": "Flat",
+    "garden": "Garden",
+    "house": "Casa",
+    "industrial_warehouse": "Galpão Industrial",
+    "land": "Terreno",
+    "loft": "Loft",
+    "penthouse": "Cobertura",
+    "small_farm": "Chácara",
+    "studio": "Studio",
+    "triplex": "Triplex",
+    "village_house": "Casa de vila"
+  },
+  "role": {
+    "broker": "Corretor",
+    "business_manager": "Business Manager",
+    "indicador": "Cadastro",
+    "owner": "Proprietário"
+  },
+  "transactionTypes": {
+    "rent": "Aluguel",
+    "rent_sell": "Aluguel ou Venda",
+    "sell": "Venda"
+  }
+}

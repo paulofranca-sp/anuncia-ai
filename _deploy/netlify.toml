@@ -1,0 +1,9 @@
+[build]
+  publish = "_site"
+  command = "mkdir -p _site && cp index.html styles.css app.js dados.js netlify.toml _site/ 2>/dev/null || (mkdir _site && copy index.html _site\\ && copy styles.css _site\\ && copy app.js _site\\ && copy dados.js _site\\ && copy netlify.toml _site\\)"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

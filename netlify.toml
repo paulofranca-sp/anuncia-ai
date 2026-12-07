@@ -2,9 +2,6 @@
   publish = "."
   command = "echo 'static deploy'"
 
-[functions]
-  directory = "functions"
-
 [[headers]]
   for = "/*"
   [headers.values]

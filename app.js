@@ -276,7 +276,7 @@
 
     var fd = new FormData($('#form'));
 
-    fetch('/.netlify/functions/recebe-cadastro', {
+    fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams(fd).toString()
