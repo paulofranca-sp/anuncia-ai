@@ -294,7 +294,7 @@
       })
       .catch(function () {
         $('#enviando').hidden = false;
-        $('#enviando').textContent = 'Não deu pra enviar agora. Tente de novo em instantes — ou fale com o Paulo pelo WhatsApp.';
+        $('#enviando').textContent = 'Não deu pra enviar agora. Tente de novo em instantes — ou fale conosco pelo WhatsApp.';
         $('#enviando').classList.add('falhou');
         btn.disabled = false;
       });
