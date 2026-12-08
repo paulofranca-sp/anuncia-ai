@@ -152,7 +152,7 @@
     var erros = 0;
     var campos = [];
 
-    if (n === 1) campos = ['proprietario'];
+    if (n === 1) campos = ['proprietario', 'email', 'telefone'];
     if (n === 2) campos = ['cep', 'number', 'region'];
     if (n === 3) campos = ['property_type', 'asking_price', 'area'];
 
@@ -163,6 +163,8 @@
       var v = String(el.value || '').trim();
       if (!v) { mostraErro(c, 'Campo obrigatório.'); erros++; return; }
       if (c === 'cep' && soNumero(v).length !== 8) { mostraErro(c, 'CEP incompleto.'); erros++; }
+      if (c === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { mostraErro(c, 'E-mail inválido.'); erros++; }
+      if (c === 'telefone' && soNumero(v).length < 10) { mostraErro(c, 'Telefone incompleto (DDD + número).'); erros++; }
       if (c === 'area' && Number(v) <= 0) { mostraErro(c, 'Informe a área em m².'); erros++; }
       if (c === 'asking_price' && valorNumerico(el) <= 0) { mostraErro(c, 'Informe o valor.'); erros++; }
     });
@@ -201,6 +203,8 @@
 
     var linhas = [
       ['Proprietário', rotulo('#proprietario')],
+      ['E-mail', rotulo('#email')],
+      ['Telefone', rotulo('#telefone')],
       ['Tipo', tipoNome],
       ['Endereço', [rotulo('#address'), rotulo('#number')].filter(function (x) { return x !== '—'; }).join(', ') || '—'],
       ['Bairro', rotulo('#region')],

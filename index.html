@@ -29,7 +29,7 @@
 
   <section class="intro">
     <h1>Vamos nessa.<br>Aqui estão os dados do imóvel.</h1>
-    <p class="intro-sub">São <strong>~5 minutos</strong>. Só características do imóvel — nada de documento, CPF ou dado bancário.</p>
+    <p class="intro-sub">São <strong>~5 minutos</strong>. Não precisamos de nenhum documento seu ou do imóvel nesta fase.</p>
     <ol class="progresso" id="progresso">
       <li data-etapa="1" class="atual"><span>1</span>Pessoas</li>
       <li data-etapa="2"><span>2</span>Endereço</li>
@@ -52,9 +52,21 @@
       </legend>
 
       <div class="campo">
-        <label for="proprietario">Nome do proprietário <b aria-hidden="true">*</b></label>
+        <label for="proprietario">Nome completo do proprietário <b aria-hidden="true">*</b></label>
         <input type="text" id="proprietario" name="proprietario" required autocomplete="name" placeholder="Ex.: Maria Silva">
         <span class="erro" data-para="proprietario"></span>
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail de contato <b aria-hidden="true">*</b></label>
+        <input type="email" id="email" name="email" required autocomplete="email" inputmode="email" placeholder="Ex.: maria@email.com">
+        <span class="erro" data-para="email"></span>
+      </div>
+
+      <div class="campo">
+        <label for="telefone">Telefone <b aria-hidden="true">*</b></label>
+        <input type="tel" id="telefone" name="telefone" required autocomplete="tel" inputmode="tel" placeholder="Ex.: (11) 91234-5678">
+        <span class="erro" data-para="telefone"></span>
       </div>
 
       <div class="campo bloqueado">
@@ -64,7 +76,7 @@
       </div>
 
       <div class="nota">
-        Telefone e e-mail do proprietário <strong>não são necessários</strong> aqui.
+        Usamos seu contato <strong>só para falar sobre este cadastro</strong>.
       </div>
     </fieldset>
 
@@ -247,9 +259,9 @@
       <div id="resumo"></div>
 
       <div class="nota lgpd">
-        <strong>Privacidade:</strong> usamos apenas o nome do proprietário e as
-        características do imóvel. Não pedimos CPF, documento, dado bancário ou
-        matrícula. Seus dados são usados só para este cadastro.
+        <strong>Privacidade:</strong> usamos apenas o nome, o e-mail e o telefone do
+        proprietário e as características do imóvel. Não pedimos CPF, documento, dado
+        bancário ou matrícula. Seus dados são usados só para este cadastro.
       </div>
     </fieldset>
 

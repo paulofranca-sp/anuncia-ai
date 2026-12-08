@@ -16,7 +16,9 @@
   /* ---------------- resumo no formato da Pilar (ordem das 5 abas) ---------------- */
   var RESUMO = [
     { grupo: '1 · Pessoas', campos: [
-      ['proprietario', 'Nome do proprietário'],
+      ['proprietario', 'Nome completo'],
+      ['email', 'E-mail de contato'],
+      ['telefone', 'Telefone'],
       ['responsavel', 'Responsável']
     ]},
     { grupo: '2 · Endereço', campos: [
