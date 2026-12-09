@@ -166,6 +166,7 @@ async function montaPayload(d) {
   p.notes = [
     `Proprietário: ${d.proprietario || '—'}`,
     temValor(d.responsavel) ? `Responsável: ${d.responsavel}` : '',
+    temValor(d.address2) ? `Complemento: ${d.address2} (a Pilar não aceita address2)` : '',
     `Autorização de divulgação: ${String(d.autorizacao || '').toLowerCase() === 'sim' ? 'sim' : 'não'}`,
     `Cadastrado no Anuncia aí em ${new Date().toLocaleString('pt-BR')}`
   ].filter(Boolean).join('\n');
@@ -177,12 +178,13 @@ async function montaPayload(d) {
 function camposRejeitados(body) {
   const texto = typeof body === 'string' ? body : JSON.stringify(body || {});
   const achados = new Set();
-  const re1 = /'([a-z_]+)' was unexpected/gi;
+  // aceita dígitos também (ex.: 'address2') — bug corrigido em 09/12/2026
+  const re1 = /'([a-z0-9_]+)' was unexpected/gi;
   let m;
   while ((m = re1.exec(texto)) !== null) achados.add(m[1]);
   const re2 = /Additional properties[^)]*\(([^)]+)\)/g;
   while ((m = re2.exec(texto)) !== null) {
-    const interno = m[1].match(/'([a-z_]+)'/gi) || [];
+    const interno = m[1].match(/'([a-z0-9_]+)'/gi) || [];
     interno.forEach(x => achados.add(x.replace(/'/g, '')));
   }
   // campos que JÁ são proibidos conhecidos (§8.1) — remove de qualquer nível
